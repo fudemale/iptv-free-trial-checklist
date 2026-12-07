@@ -2,9 +2,18 @@
   "manifest_version": 3,
   "name": "IPTV Free Trial Checklist",
   "version": "1.0.0",
-  "description": "A step-by-step checklist for testing an IPTV free trial properly: peak-time stability, guide, channel switching, catch-up and support.",
-  "permissions": ["storage"],
-  "action": { "default_popup": "popup.html", "default_title": "IPTV Free Trial Checklist" },
-  "icons": { "16": "icons/icon16.png", "48": "icons/icon48.png", "128": "icons/icon128.png" },
+  "description": "A step-by-step checklist for testing an IPTV free trial: peak-time stability, TV guide, channel switching, catch-up and support.",
+  "permissions": [
+    "storage"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "IPTV Free Trial Checklist"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
   "homepage_url": "https://ayeptv.com/trial"
 }
